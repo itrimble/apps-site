@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 858" width="960" height="858" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Vulkan writes faster; reading depends on context</title>
+<desc id="chart-desc">18 measured cards on strix1 (higher tokens/s is faster; yellow whisker = ROCm variance)</desc>
+<rect width="960" height="858" rx="14" fill="#101215" stroke="#2a2f37"/>
+<text x="28" y="30" fill="#8fd3ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">AI BENCHMARK SUITE · STRIX1 · LLAMA-BENCH</text>
+<text x="28" y="58" fill="#eceef2" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">Vulkan writes faster; reading depends on context</text>
+<text x="28" y="82" fill="#a3acba" font-family="system-ui, -apple-system, sans-serif" font-size="14">18 measured cards on strix1 (higher tokens/s is faster; yellow whisker = ROCm variance)</text>
+<rect x="28" y="110" width="14" height="14" rx="3" fill="#8fd3ff"/>
+<text x="50" y="122" fill="#eceef2" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Vulkan</text>
+<rect x="213" y="110" width="14" height="14" rx="3" fill="#f29a7e"/>
+<text x="235" y="122" fill="#eceef2" font-family="system-ui, sans-serif" font-size="13" font-weight="600">ROCm 10.2.0</text>
+<line x1="28" y1="136" x2="932" y2="136" stroke="#2a2f37" stroke-width="1"/>
+<text x="28" y="170" fill="#eceef2" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Writing / Decode Speed (0K context)</text>
+<text x="932" y="170" text-anchor="end" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="12">tok/s</text>
+<rect x="28" y="184" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="207" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Inkling 2 Mini</text>
+<text x="40" y="224" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">Q8_0 (0K context)</text>
+<rect x="223" y="194" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="194" width="400" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="204" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 25.3</text>
+<rect x="223" y="213" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="213" width="343" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="223" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 21.7</text>
+<rect x="866" y="198" width="56" height="22" rx="11" fill="#22262d" stroke="#7ee2b8"/>
+<text x="894" y="213" text-anchor="middle" fill="#7ee2b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">+17%</text>
+<rect x="28" y="242" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="265" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Qwen3.8 Flash-Next</text>
+<text x="40" y="282" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">IQ4_XS</text>
+<rect x="223" y="252" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="252" width="484" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="262" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 30.6</text>
+<rect x="223" y="271" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="271" width="427" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="281" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 27.0</text>
+<rect x="866" y="256" width="56" height="22" rx="11" fill="#22262d" stroke="#7ee2b8"/>
+<text x="894" y="271" text-anchor="middle" fill="#7ee2b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">+13%</text>
+<rect x="28" y="300" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="323" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">GLM 5.3 Flash</text>
+<text x="40" y="340" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">IQ2_XXS</text>
+<rect x="223" y="310" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="310" width="302" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="320" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 19.1</text>
+<rect x="223" y="329" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="329" width="269" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="339" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 17.0</text>
+<rect x="866" y="314" width="56" height="22" rx="11" fill="#22262d" stroke="#7ee2b8"/>
+<text x="894" y="329" text-anchor="middle" fill="#7ee2b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">+12%</text>
+<text x="28" y="392" fill="#eceef2" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Short-Context Reading / Prefill (512 tokens)</text>
+<text x="932" y="392" text-anchor="end" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="12">tok/s</text>
+<rect x="28" y="406" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="429" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Inkling 2 Mini</text>
+<text x="40" y="446" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">512-token prompt</text>
+<rect x="223" y="416" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="416" width="424" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="426" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 552</text>
+<rect x="223" y="435" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="435" width="388" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="445" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 505</text>
+<rect x="866" y="420" width="56" height="22" rx="11" fill="#22262d" stroke="#7ee2b8"/>
+<text x="894" y="435" text-anchor="middle" fill="#7ee2b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">+9%</text>
+<rect x="28" y="464" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="487" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Qwen3.8 Flash-Next</text>
+<text x="40" y="504" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">512-token prompt</text>
+<rect x="223" y="474" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="474" width="484" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="484" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 630</text>
+<rect x="223" y="493" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="493" width="444" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="503" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 578</text>
+<rect x="866" y="478" width="56" height="22" rx="11" fill="#22262d" stroke="#7ee2b8"/>
+<text x="894" y="493" text-anchor="middle" fill="#7ee2b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">+9%</text>
+<rect x="28" y="522" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="545" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">GLM 5.3 Flash</text>
+<text x="40" y="562" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">512-token prompt</text>
+<rect x="223" y="532" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="532" width="157" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="542" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 205</text>
+<rect x="223" y="551" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="551" width="200" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="561" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 260</text>
+<rect x="866" y="536" width="56" height="22" rx="11" fill="#22262d" stroke="#f29a7e"/>
+<text x="894" y="551" text-anchor="middle" fill="#f29a7e" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">-21%</text>
+<text x="28" y="614" fill="#eceef2" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Long-Context Reading / Prefill (8,192 tokens)</text>
+<text x="932" y="614" text-anchor="end" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="12">tok/s</text>
+<rect x="28" y="628" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="651" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Inkling 2 Mini</text>
+<text x="40" y="668" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">8,192-token prompt</text>
+<rect x="223" y="638" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="638" width="366" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="648" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 491</text>
+<rect x="223" y="657" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="657" width="252" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="667" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 339</text>
+<rect x="866" y="642" width="56" height="22" rx="11" fill="#22262d" stroke="#7ee2b8"/>
+<text x="894" y="657" text-anchor="middle" fill="#7ee2b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">+45%</text>
+<rect x="28" y="686" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="709" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Qwen3.8 Flash-Next</text>
+<text x="40" y="726" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">ROCm spread 433-650</text>
+<rect x="223" y="696" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="696" width="448" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="706" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 601</text>
+<rect x="223" y="715" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="715" width="471" height="12" rx="6" fill="#f29a7e"/>
+<line x1="545" y1="721" x2="707" y2="721" stroke="#f6c96e" stroke-width="2.5"/>
+<line x1="545" y1="716" x2="545" y2="726" stroke="#f6c96e" stroke-width="2"/>
+<line x1="707" y1="716" x2="707" y2="726" stroke="#f6c96e" stroke-width="2"/>
+<text x="719" y="725" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 633 (433–650)</text>
+<rect x="866" y="700" width="56" height="22" rx="11" fill="#22262d" stroke="#f29a7e"/>
+<text x="894" y="715" text-anchor="middle" fill="#f29a7e" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">-5%</text>
+<rect x="28" y="744" width="904" height="50" rx="8" fill="#181b20" stroke="#2a2f37"/>
+<text x="40" y="767" fill="#eceef2" font-family="system-ui, sans-serif" font-size="14" font-weight="700">GLM 5.3 Flash</text>
+<text x="40" y="784" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">8,192-token prompt</text>
+<rect x="223" y="754" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="754" width="133" height="12" rx="6" fill="#8fd3ff"/>
+<text x="719" y="764" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">VK 178</text>
+<rect x="223" y="773" width="484" height="12" rx="6" fill="#22262d"/>
+<rect x="223" y="773" width="162" height="12" rx="6" fill="#f29a7e"/>
+<text x="719" y="783" fill="#eceef2" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">ROCm 218</text>
+<rect x="866" y="758" width="56" height="22" rx="11" fill="#22262d" stroke="#f29a7e"/>
+<text x="894" y="773" text-anchor="middle" fill="#f29a7e" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">-18%</text>
+<line x1="28" y1="820" x2="932" y2="820" stroke="#2a2f37"/>
+<text x="28" y="843" fill="#a3acba" font-family="ui-monospace, Menlo, monospace" font-size="11">Measured on strix1 · BenchmaXXer /catalog card:* sweeps · Dec 2026</text>
+</svg>

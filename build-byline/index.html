@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build Byline — a self-hosted publishing engine for developers</title>
+  <meta name="description" content="Turn real screenshots, measurements and changes from a coding session into illustrated devlogs and social drafts. In development at Remnant Security.">
+  <link rel="canonical" href="https://apps.remnantsecurity.com/build-byline/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="byline.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Build Byline">
+  <meta property="og:description" content="Turn a coding session into an illustrated devlog. A self-hosted publishing engine for developers.">
+  <meta property="og:url" content="https://apps.remnantsecurity.com/build-byline/">
+  <meta property="og:image" content="https://apps.remnantsecurity.com/build-byline/media/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Build Byline alongside a dated frame from the Comfy Golf development diary.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Build Byline","url":"https://apps.remnantsecurity.com/build-byline/","applicationCategory":"DeveloperApplication","description":"Self-hosted developer publishing engine in development.","publisher":{"@type":"Organization","name":"Remnant Security Group LLC"}}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="mast" aria-label="Portfolio"><div class="sheet">
+  <a class="brand" href="../"><img src="../favicon.svg" width="28" height="28" alt="">Remnant Apps</a>
+  <a class="back" href="../">Portfolio <span aria-hidden="true">↗</span></a>
+</div></nav>
+<main id="main">
+  <header class="cover sheet">
+    <div class="intro">
+      <p class="kicker">Developer tools <span> / </span> In development</p>
+      <h1>Build <em>Byline</em></h1>
+      <p class="promise">Turn a coding session into an illustrated devlog.</p>
+      <p class="explain">Keep the frame where the fix first worked. Build Byline pairs it with your measurements and session notes to draft a story and a thread for X.</p>
+      <a class="cta" href="https://blog.remnantsecurity.com/comfy-golf-and-butcher-bay-visual-iterations/2026-12-03/">Read the example devlog <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="viewer">
+      <div class="viewer-title"><strong>Comfy Golf</strong><span>Build captures</span></div>
+      <fieldset>
+        <legend class="sr">Choose a Comfy Golf capture date</legend>
+        <input id="date-16" type="radio" name="capture"><label for="date-16">Nov 16</label>
+        <input id="date-25" type="radio" name="capture" checked><label for="date-25">Nov 25</label>
+        <input id="date-01" type="radio" name="capture"><label for="date-01">Dec 01</label>
+        <figure class="frame first">
+          <img src="media/early.webp" width="1000" height="625" alt="The early tee view displays a red warning where the golfer should be.">
+          <figcaption>The missing character pack left a warning on the tee. Captured November 16, 2026.</figcaption>
+        </figure>
+        <figure class="frame middle">
+          <img src="media/crowd.webp" width="1000" height="625" alt="A golfer addresses the ball on a striped fairway with spectators lining the tee.">
+          <figcaption>Fairway stripes and a crowd of 452 on the opening tee. Captured November 25, 2026.</figcaption>
+        </figure>
+        <figure class="frame last">
+          <img src="media/deck.webp" width="1000" height="625" alt="Comfy Golf on Steam Deck with a curved swing meter and percentage marks.">
+          <figcaption>Six percentage marks make the swing meter easier to read on Steam Deck. Captured December 1, 2026.</figcaption>
+        </figure>
+      </fieldset>
+    </div>
+  </header>
+  <section class="outputs sheet" aria-labelledby="output-title">
+    <h2 id="output-title">From the build log</h2>
+    <div class="examples">
+      <article>
+        <h3>One clip from sixteen days on the tee</h3>
+        <p>The same dated game frames can illustrate a long post and become a short reel for a social feed. Play the cut used in the Comfy Golf story.</p>
+        <figure><video controls playsinline preload="none" poster="media/reel.webp" width="600" height="600" aria-label="Play the silent Comfy Golf development reel"><source src="media/iterations.mp4" type="video/mp4"></video>
+          <figcaption>Silent iteration reel assembled for Product Diary on December 3, 2026.</figcaption></figure>
+      </article>
+      <article>
+        <h3>A chart that explains a benchmark</h3>
+        <p>Vulkan generated text faster across three models. Reading a long prompt gave a different result. The chart keeps both measurements in view.</p>
+        <figure><a href="media/drivers.svg" aria-label="Open the full-size driver comparison chart"><img loading="lazy" src="media/drivers.svg" width="960" height="858" alt="Measured text generation and prompt processing speeds for three models using ROCm and Vulkan."></a>
+          <figcaption>Driver comparison drawn from 18 result cards, December 2, 2026. <a href="https://blog.remnantsecurity.com/aibenchmarksuite/2026-12-02/">Read the benchmark</a>.</figcaption></figure>
+      </article>
+    </div>
+  </section>
+  <section class="install sheet" aria-labelledby="status-title">
+    <h2 id="status-title">Running at Remnant</h2>
+    <div><p>Build Byline is the engine behind our Product Diary. The session scribe saves captures locally and drafts in Markdown. For X, it checks the linked article, media, duplicate posts and pacing before sending from the queue.</p>
+    <p>We’re developing a self-hosted edition for other developers. Pricing and a public installer haven’t been announced.</p></div>
+  </section>
+</main>
+<footer class="sheet"><span>Remnant Security Group LLC</span><a href="../">All apps <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
