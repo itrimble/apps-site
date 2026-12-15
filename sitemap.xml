@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://apps.remnantsecurity.com/</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://apps.remnantsecurity.com/privacy.html</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://apps.remnantsecurity.com/support.html</loc><lastmod>2026-08-26</lastmod></url>
+  <url><loc>https://apps.remnantsecurity.com/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://apps.remnantsecurity.com/privacy.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://apps.remnantsecurity.com/support.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://apps.remnantsecurity.com/build-byline/</loc></url>
+  <url><loc>https://apps.remnantsecurity.com/voice-by-default/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://apps.remnantsecurity.com/voice-by-default/guide/</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

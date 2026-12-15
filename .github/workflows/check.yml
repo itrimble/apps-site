@@ -18,3 +18,5 @@ jobs:
           python-version: "3.12"
       - name: Static site checks
         run: python3 scripts/check-site.py
+      - name: Check product metadata, media and navigation
+        run: python3 -B -m unittest discover tests -v
