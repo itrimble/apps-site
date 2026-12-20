@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Remnant Security Apps &amp; Web — public software</title>
-  <meta name="description" content="Public apps and web tools from Remnant Security Group LLC: Lectern AI, SnapDog, StatBar, Voice by Default, TintChord, CyberSim, Plumber Puzzle: Pipe Flow, Lightfence, Night Chorus, Meridian: Landfall, Plastic Front, Comfy Golf, AI Budget Build, Remnant AI Models and Let Me Retire.">
+  <meta name="description" content="Public apps and web tools from Remnant Security Group LLC: Lectern AI, SnapDog, StatBar, Voice by Default, TintChord, Conductor, CyberSim, Plumber Puzzle: Pipe Flow, Lightfence, Night Chorus, Meridian: Landfall, Plastic Front, Comfy Golf, AI Budget Build, Remnant AI Models and Let Me Retire.">
   <link rel="canonical" href="https://apps.remnantsecurity.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
@@ -12,6 +12,13 @@
   <style>
     .card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
     .card h3 { margin:0; }
+    #conductor .card-top { justify-content:flex-start; }
+    #conductor .badge { color:var(--text); }
+    #conductor a:not(.button) { text-decoration:underline; text-underline-offset:3px; }
+    @media (prefers-color-scheme: light) {
+      #conductor { --muted:#475569; }
+      #conductor a:not(.button) { color:#036373; }
+    }
     .card .meta { color:var(--muted); font-size:.9rem; margin:.35em 0 .7em; }
     .card .actions { margin-top:14px; }
     .grid.game-previews { grid-template-columns:repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
@@ -22,7 +29,7 @@
     .draft { margin:18px 0 0; padding:10px 14px; border:1px dashed var(--border); border-radius:10px; color:var(--muted); font-size:.88rem; }
   </style>
   <meta property="og:title" content="Remnant Security Apps &amp; Web — public software">
-  <meta property="og:description" content="Public apps and web tools from Remnant Security Group LLC: Lectern AI, SnapDog, StatBar, Voice by Default, TintChord, CyberSim, Plumber Puzzle: Pipe Flow, Lightfence, Night Chorus, Meridian: Landfall, Plastic Front, Comfy Golf, AI Budget Build, Remnant AI Models and Let Me Retire.">
+  <meta property="og:description" content="Public apps and web tools from Remnant Security Group LLC: Lectern AI, SnapDog, StatBar, Voice by Default, TintChord, Conductor, CyberSim, Plumber Puzzle: Pipe Flow, Lightfence, Night Chorus, Meridian: Landfall, Plastic Front, Comfy Golf, AI Budget Build, Remnant AI Models and Let Me Retire.">
   <meta property="og:image" content="https://apps.remnantsecurity.com/og-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -111,6 +118,21 @@
         <div class="actions">
           <a class="button primary" href="./voice-by-default/">Get Voice by Default</a>
           <a class="button secondary" href="https://remnantsecurity.gumroad.com/l/voice-by-default">Gumroad · $0+</a>
+        </div>
+      </article>
+
+      <article class="card" id="conductor">
+        <div class="card-top">
+          <img src="/icons/conductor.png" alt="" width="56" height="56" style="border-radius:14px;flex:0 0 auto">
+          <h3>Conductor</h3>
+          <span class="badge">Free · macOS, Linux &amp; Windows</span>
+        </div>
+        <p>Start a build in your editor. Conductor checks which computer has the tools, memory and disk space to run it. The live map shows what’s running and why a job is waiting.</p>
+        <p class="meta">Open source under the MIT license. The Mac download is signed and notarized. Storage cleanup is optional.</p>
+        <p><a href="https://github.com/itrimble/conductor-fleet">GitHub</a> · <a href="https://conductor.remnantsecurity.com/guide/">Setup guide</a></p>
+        <div class="actions">
+          <a class="button primary" href="https://conductor.remnantsecurity.com/#download">Get Conductor</a>
+          <a class="button secondary" href="https://conductor.remnantsecurity.com/">See the fleet</a>
         </div>
       </article>
 
