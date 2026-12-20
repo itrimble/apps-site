@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>TintChord User Guide</title>
+<meta name="description" content="Install and use TintChord. Match your Mac displays with one photo. Compare the changes before keeping them." />
+<link rel="canonical" href="https://apps.remnantsecurity.com/tintchord/guide/" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Remnant Security Group LLC" />
+<meta property="og:url" content="https://apps.remnantsecurity.com/tintchord/guide/" />
+<meta property="og:title" content="TintChord User Guide" />
+<meta property="og:description" content="Install and use TintChord. Match your Mac displays with one photo. Compare the changes before keeping them." />
+<meta property="og:image" content="https://apps.remnantsecurity.com/tintchord/og-image.png" />
+<meta property="og:image:alt" content="TintChord for Mac. Four colors merge into a single white line on a monitor." />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:image:alt" content="TintChord for Mac. Four colors merge into a single white line on a monitor." />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TintChord","url":"https://apps.remnantsecurity.com/tintchord/guide/","description":"Install and use TintChord. Match your Mac displays with one photo. Compare the changes before keeping them.","softwareVersion":"1.0.0","operatingSystem":"macOS 14 or later on Apple silicon or Intel","image":"https://apps.remnantsecurity.com/tintchord/og-image.png","applicationCategory":"UtilitiesApplication","downloadUrl":"https://github.com/itrimble/tintchord/releases/download/v1.0.0/TintChord-1.0.0.dmg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://apps.remnantsecurity.com/tintchord/"}}</script>
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="TintChord User Guide" />
+<meta name="twitter:description" content="Install and use TintChord. Match your Mac displays with one photo. Compare the changes before keeping them." />
+<meta name="twitter:image" content="https://apps.remnantsecurity.com/tintchord/og-image.png" />
+<style>
+:root{--bg:#09090b;--panel:#111114;--fg:#d4d4d8;--strong:#fafafa;--muted:#a1a1aa;--line:#27272a;--accent:#5eead4;--code:#18181b}
+@media (prefers-color-scheme:light){:root{--bg:#fafafa;--panel:#fff;--fg:#27272a;--strong:#09090b;--muted:#52525b;--line:#d4d4d8;--accent:#2a695f;--code:#f4f4f5}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--strong);color:var(--bg);padding:8px 12px;border-radius:4px;z-index:9}
+.skip:focus{left:8px}
+header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+header.top div{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;gap:16px;align-items:center;justify-content:space-between;font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace}
+header.top a{color:var(--fg);text-decoration:none}
+header.top a:hover{color:var(--strong)}
+header.top .brand{display:flex;align-items:center;gap:8px;color:var(--strong)}
+header.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}
+.wrap>*{min-width:0}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 16px 80px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.wrap{grid-template-columns:1fr;gap:16px}}
+aside nav{position:sticky;top:64px;font-size:14px}
+@media (max-width:860px){aside nav{position:static}}
+aside h2{font:600 12px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+aside ol{list-style:none;margin:0;padding:0}
+aside li a{display:block;padding:4px 0;color:var(--fg);text-decoration:none}
+aside li a:hover{color:var(--accent)}
+@media (max-width:860px){aside details>summary{cursor:pointer;font-weight:600}aside ol{margin-top:8px}}
+@media (min-width:861px){aside details>summary{display:none}}
+@media (max-width:860px){aside details h2{display:none}}
+main h1{font:700 34px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--strong);margin:0 0 8px}
+main .lead{color:var(--muted);margin:0 0 24px}
+main h2{font:700 24px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--strong);margin:48px 0 12px;padding-top:8px;border-top:1px solid var(--line);scroll-margin-top:64px}
+main h3{font:700 18px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--strong);margin:32px 0 8px;scroll-margin-top:64px}
+pre,code{overflow-wrap:anywhere}
+pre{overflow-x:auto}
+code{font:.9em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:.1em .35em;border-radius:4px}
+.tw{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--panel);color:var(--strong);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+li{margin:4px 0}
+strong{color:var(--strong)}
+footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--muted);font:12px ui-monospace,Menlo,monospace}
+main figure{margin:1.75rem 0;text-align:center}
+main figure img{width:100%;height:auto;display:block;margin:auto;border-radius:12px;box-shadow:0 8px 28px #0003}
+main figure figcaption{font-size:.9rem;color:var(--muted);margin-top:.85rem}
+main a{overflow-wrap:anywhere}
+main h1,main h2,main h3{font-family:inherit;letter-spacing:-.025em}
+header.top div{font-family:inherit}
+@media(max-width:420px){header.top nav a:last-child{display:none}}
+html{scroll-padding-top:3rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#guide">Skip to the guide</a>
+<header class="top"><div>
+  <a class="brand" href="../"><img src="../icon-64.png" width="22" height="22" alt="" style="border-radius:5px" /> TintChord</a>
+  <nav aria-label="Primary"><a href="../">Home</a><a href="../#buy">Download</a><a href="https://apps.remnantsecurity.com/">More apps</a></nav>
+</div></header>
+<div class="wrap">
+<aside><nav aria-label="Guide contents"><details open><summary>Contents</summary><h2>Contents</h2><ol>
+<li><a href="#install">Install TintChord</a></li>
+<li><a href="#displays">Set up the displays</a></li>
+<li><a href="#photo">Get the photo right</a></li>
+<li><a href="#preview">Compare the result</a></li>
+<li><a href="#menu-bar">Use the menu bar</a></li>
+<li><a href="#login">Start at sign-in</a></li>
+<li><a href="#privacy">Privacy</a></li>
+<li><a href="#support">Troubleshooting and support</a></li>
+</ol></details></nav></aside>
+<main id="guide">
+<h1>TintChord User Guide</h1>
+<p class="lead">Version 1.0.0 · macOS 14 or later on Apple silicon or Intel · <a href="../">apps.remnantsecurity.com</a></p>
+<p>A phone photo gives you a way to compare several displays under the same exposure. Start with the monitor whose colors you like. Leave that one alone and bring the others closer to it. You can also <a href="../#tour">watch the 34-second sample tour</a>.</p>
+<h2 id="install">Install TintChord</h2>
+<ol type="1">
+<li><a href="https://github.com/itrimble/tintchord/releases/download/v1.0.0/TintChord-1.0.0.dmg">Download TintChord 1.0.0 for Mac</a>. The same signed and notarized disk image contains the Apple silicon and Intel builds.</li>
+<li>Open <strong>TintChord-1.0.0.dmg</strong>. Drag <strong>TintChord</strong> onto the <strong>Applications</strong> shortcut, then eject the disk image.</li>
+<li>Launch TintChord from Applications. If you have one screen, or you just want to see how it works, select <strong>Try sample setup</strong>. Choose <strong>Use my displays</strong> when you’re ready.</li>
+</ol>
+<details>
+<summary>
+Verify the download
+</summary>
+<p>
+Compare the result of this Terminal command with the SHA-256 checksum below, or get the <a href="https://github.com/itrimble/tintchord/releases/download/v1.0.0/TintChord-1.0.0.dmg.sha256">checksum file</a> from the release.
+</p>
+<pre><code>shasum -a 256 ~/Downloads/TintChord-1.0.0.dmg</code></pre>
+<p>
+<code id="checksum">4e49300b28c7afa401e7d4fbb8f89c390c83122264ea9381df0d54565cfd3b11</code>
+</p>
+</details>
+<h2 id="displays">Set up the displays</h2>
+<p>Use at least two extended displays in SDR. A closed MacBook lid is fine when macOS is already driving the external displays. Sit where you normally work. Get brightness roughly even using the monitors’ physical buttons.</p>
+<p>Temporarily pause Night Shift, True Tone and other tools that alter display colors. Two apps changing the same display can interfere with each other. If you already have a saved match in TintChord, pause it before taking a new photo.</p>
+<p>In <strong>Overview</strong>, pick the reference. TintChord leaves its settings alone. The panorama is a visual aid. Compare the actual screens when deciding what to keep.</p>
+<figure>
+<img src="../screens/overview.webp" alt="The sample studio screen is marked with a star as the reference. The other three screens have different color casts." width="2080" height="1452" loading="lazy" />
+<figcaption>
+<em>Screen A is the reference in the sample setup. Captured December 19, 2026.</em>
+</figcaption>
+</figure>
+<h2 id="photo">Get the photo right</h2>
+<ol type="1">
+<li>Click <strong>Show cards</strong> or press <strong>Command–K</strong>. Each screen gets a letter, a code and a large gray patch.</li>
+<li>Turn the flash off. Keep the camera as square to the screens as you can. Include the reference and at least one other display in one frame. If a patch looks white or catches a reflection, lower the exposure or change the angle.</li>
+<li>Close any card to dismiss all of them. They also disappear after five minutes.</li>
+<li>Open the photo or drop it into TintChord. Use a HEIC, JPEG or PNG file no larger than 80 MB. Make sure each letter sits in the center of its gray patch. To correct a marker, select the display, then click the patch.</li>
+<li>Choose <strong>Calculate match</strong>. Unmarked screens stay unchanged. Leave <strong>Also dim brighter screens</strong> off if you want to preserve as much brightness as possible.</li>
+</ol>
+<figure>
+<img src="../screens/photo.webp" alt="Each of four gray patches contains its matching display letter. The color readings appear beneath the image." width="2080" height="1452" loading="lazy" />
+<figcaption>
+<em>The four generated cards in Photo, captured December 19, 2026.</em>
+</figcaption>
+</figure>
+<h2 id="preview">Compare the result</h2>
+<p>In <strong>Fine-tune</strong>, select the screen you want to adjust. The sliders work with or without a photo. Try lowering red on a screen that looks pink, or blue on a screen that looks cold. Move a little at a time. Higher midtone values darken the grays.</p>
+<p>Click <strong>Preview for 30s</strong>. Compare a familiar image or drag the same white document between screens. Use <strong>See original</strong> and <strong>See match</strong> to switch back and forth. The countdown keeps running while you compare.</p>
+<ul>
+<li><strong>Keep match</strong> saves this set of adjustments. It replaces the previous saved match.</li>
+<li><strong>Undo</strong>, Escape or the end of the timer restores the previous colors. You can still edit the sliders.</li>
+<li>A saved match in sample mode lasts for that demo only. It never applies to physical displays.</li>
+</ul>
+<figure>
+<img src="../screens/balanced.webp" alt="Overview shows the estimated panorama, the active status and a Pause match button." width="2080" height="1452" loading="lazy" />
+<figcaption>
+<em>The sample panorama after Keep match, captured December 19, 2026.</em>
+</figcaption>
+</figure>
+<h2 id="menu-bar">Use the menu bar</h2>
+<p>Click the monitor icon to check the reference and the adjustments for each display. During a preview, the icon shows the time left. You can compare, keep or undo from the panel. After saving, the switch pauses or resumes the match. Select an adjustable screen to return to its sliders.</p>
+<p>Close the window to leave TintChord running. Right-click the icon for quick actions, including <strong>Quit TintChord</strong>. Quitting restores color tables the app still controls.</p>
+<h2 id="login">Start at sign-in</h2>
+<p>After keeping a real match, open <strong>Settings</strong>. Two independent options start off.</p>
+<ul>
+<li><strong>Open at login</strong> starts TintChord in the menu bar after you sign in. If macOS requests approval, use <strong>Approve in Login Items</strong>.</li>
+<li><strong>Apply saved match automatically</strong> restores your saved adjustments when TintChord starts or the same set of displays reconnects.</li>
+</ul>
+<p>Enable both if you want your colors to return at sign-in. Pausing turns automatic matching off. If your displays change, confirm the reference before saving a new match.</p>
+<h2 id="privacy">Privacy</h2>
+<p>TintChord processes the selected photo locally in memory. It never uploads it or saves another copy. <strong>Close photo</strong> releases the image. Keeping the match also releases it. Your original photo remains in its original location.</p>
+<p>The app saves one match with display identifiers and adjustments in your Mac’s Application Support folder. It also keeps a recovery copy of the color tables it changes, so an interruption can be handled on the next launch. It does not edit monitor firmware or installed ColorSync profiles. It has no account system or analytics.</p>
+<p>To clear the match, use <strong>Settings</strong> and choose <strong>Remove saved match</strong>. To uninstall, turn off <strong>Open at login</strong>, remove the saved match, quit TintChord and move the app from Applications to the Trash.</p>
+<h2 id="support">Troubleshooting and support</h2>
+<p><strong>A display is missing or unavailable.</strong> Check that macOS sees it in Displays and that mirroring is off. Some HDR and virtual displays lack independent color controls. Use the comparison cards with the monitor’s buttons if software adjustments are unavailable.</p>
+<p><strong>The photo gives a poor match.</strong> Check for glare and clipped highlights. Avoid comparing patches from separate photos. If a channel reaches its limit, bring the physical brightness closer and try again. Phones process color, and panels have different viewing angles and gamuts. Use a colorimeter for color-critical work.</p>
+<p><strong>A match stopped unexpectedly.</strong> If another utility or macOS changes a color table, TintChord leaves the new values alone. Pause competing adjustments and review your settings. If a screen was unplugged during a preview, reconnect it and launch TintChord. Choose <strong>Retry restore</strong> if offered.</p>
+<p><a href="https://github.com/itrimble/tintchord/issues/new/choose">Report an issue on GitHub</a> or <a href="mailto:iantrimble@remnantsecurity.com">email support</a>. Include your macOS version, the number of screens, what happened and whether you see it in the sample setup. Please leave out desk photos, serial numbers and display identifiers.</p>
+<p><a href="https://github.com/itrimble/tintchord">Source code</a> · <a href="https://github.com/itrimble/tintchord/releases/tag/v1.0.0">Release notes</a> · <a href="../">Back to TintChord</a></p>
+
+</main>
+</div>
+<script>if(matchMedia('(max-width:860px)').matches){var d=document.querySelector('aside details');if(d)d.open=false}</script>
+<footer><p>© 2026 Remnant Security Group LLC · <a href="../">TintChord</a> · <a href="https://apps.remnantsecurity.com/">More apps</a></p></footer>
+</body>
+</html>
