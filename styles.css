@@ -75,3 +75,9 @@ section { padding: clamp(40px, 6vw, 80px) 0; }
 .footer a:hover { color: var(--accent); }
 .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--soft);
   border: 1px solid var(--border); color: var(--muted); font-size: .78rem; }
+
+@media (max-width: 480px) {
+  .nav-inner { flex-wrap: wrap; height: auto; padding-top: 12px; padding-bottom: 10px; }
+  .links { display: flex; flex-basis: 100%; justify-content: space-between; margin-top: 6px; }
+  .links a { margin-left: 0; font-size: .875rem; padding: 4px 0; }
+}
